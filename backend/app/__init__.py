@@ -13,7 +13,7 @@ def create_app():
 
     CORS(app, origins=[
     "http://localhost:5173",
-    "https://ip-sentinel-1.onrender.com"
+    "https://pp-ip-sentinal-frontend-0kgq.onrender.com"
     ])
 
     # SECRET KEY
