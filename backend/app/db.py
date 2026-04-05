@@ -3,7 +3,7 @@ import os
 
 MONGO_URI = os.environ.get(
     "MONGO_URI",
-    "mongodb+srv://HarshTiwari:Harsh123@ipsentinal.oj1nlis.mongodb.net/ip_monitoring_system?retryWrites=true&w=majority&appName=IPSentinal"
+    "mongodb+srv://pranavpayghan:pranavpayghan123@pranav1.lablrrj.mongodb.net/?appName=Pranav1"
 )
 
 client = MongoClient(MONGO_URI)
